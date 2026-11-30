@@ -12,6 +12,14 @@
 ![arch-review demo output](docs/screenshot.png)
 <sub>`npx -y github:blitzhash360-web/blitzhash-architecture-review demo` on a fake Next.js + Supabase + Stripe + OpenAI app with planted problems. Its keys are fake, and the output names the kind of key and where it is, never the value. Full report: [examples/sample-report.md](examples/sample-report.md).</sub>
 
+## Using an AI coding agent? Paste this prompt
+
+```text
+Set up https://github.com/blitzhash360-web/blitzhash-architecture-review in this project (skill, review report, CI check, fixes with my OK) by following its AGENTS.md completely (every step, not just the install), then run the verification steps and tell me the results.
+```
+
+Works with Cursor, Claude Code, Codex, Copilot, Windsurf and other agents that read [`AGENTS.md`](AGENTS.md), which holds the full step-by-step procedure, a Definition of done and rollback steps.
+
 ## Quick start (3 steps)
 
 ```bash
@@ -123,11 +131,8 @@ A static scan reads code. It can't log in, hit your APIs or open your dashboards
 
 Original BlitzHash work, MIT licensed, no third-party code and zero dependencies. The skill follows the [Agent Skills](https://agentskills.io) `SKILL.md` format; install targets follow the public docs for [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/skills), [Cursor rules](https://docs.cursor.com/context/rules) and [AGENTS.md](https://agents.md). Diagrams use [Mermaid](https://mermaid.js.org), which GitHub renders natively. Not affiliated with any tool or service named here.
 
+The idea of a founder-friendly architecture picture was inspired by [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (MIT). This repo does not include code from that project.
+
 ---
 
 Built by BlitzHash: need a senior team to check or scale your AI-built app? Free assessment at https://blitzhash.com
-
-
-## Credits
-
-The idea of a founder-friendly architecture picture was inspired by [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (MIT). This repo does not include code from that project.
