@@ -117,7 +117,7 @@ A static scan reads code. It can't log in, hit your APIs or open your dashboards
 - Walk through the business logic: prices, roles, refunds, the edge cases your users will find
 - Scan dependencies and git history for known vulnerabilities and old keys
 
-**Want a second pair of eyes?** BlitzHash does these reviews for AI-built apps. [Get a free assessment](https://blitzhash.com).
+**Want a second pair of eyes?** BlitzHash does these reviews for AI-built apps. [Book a 15-minute launch review](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-architecture-review).
 
 ## Related BlitzHash tools
 
@@ -135,4 +135,4 @@ The idea of a founder-friendly architecture picture was inspired by [cathrynlave
 
 ---
 
-Built by BlitzHash: need a senior team to check or scale your AI-built app? Free assessment at https://blitzhash.com
+Want a person to read your results? 15-minute launch review: [blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-architecture-review](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-architecture-review)
